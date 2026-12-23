@@ -1,1 +1,9 @@
-**/sandbox/results/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+results/
+runtime/
+*.tmp
+.DS_Store
+Thumbs.db

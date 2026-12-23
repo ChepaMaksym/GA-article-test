@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="337" viewBox="0 0 1000 337" role="img" aria-labelledby="title description">
+<title id="title">Evaluations saved at 93% of the optimum</title>
+<desc id="description">Tournament selection with threshold 28 compared with threshold 145 and a donor schedule. The interval crosses zero for the KPLIB donor comparison.</desc>
+<rect width="1000" height="337" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#151515" font-size="17">
+<text x="24" y="33" text-anchor="start" font-weight="700" font-size="22">Evaluations saved by tournament selection with threshold 28</text>
+<text x="24" y="60" text-anchor="start" font-weight="400" font-size="16">15 individuals, 90% crossover, 1% bit mutation. Positive values favour the candidate.</text>
+<text x="24" y="97" text-anchor="start" font-weight="700" font-size="17">Control</text>
+<text x="180" y="97" text-anchor="start" font-weight="700" font-size="17">Dataset</text>
+<text x="590" y="97" text-anchor="middle" font-weight="700" font-size="17">Difference and 99.75% interval</text>
+<text x="973" y="97" text-anchor="end" font-weight="700" font-size="17">Mean</text>
+<path d="M23 110 L976 110" stroke="#171717" stroke-width="1" fill="none"/>
+<path d="M415.8 111 L415.8 269" stroke="#333333" stroke-width="1.3" fill="none"/>
+<text x="415.8" y="291" text-anchor="middle" font-weight="400" font-size="15">0</text>
+<path d="M531.8 111 L531.8 269" stroke="#dedede" stroke-width="1.3" fill="none"/>
+<text x="531.8" y="291" text-anchor="middle" font-weight="400" font-size="15">50</text>
+<path d="M647.8 111 L647.8 269" stroke="#dedede" stroke-width="1.3" fill="none"/>
+<text x="647.8" y="291" text-anchor="middle" font-weight="400" font-size="15">100</text>
+<path d="M763.8 111 L763.8 269" stroke="#dedede" stroke-width="1.3" fill="none"/>
+<text x="763.8" y="291" text-anchor="middle" font-weight="400" font-size="15">150</text>
+<path d="M879.8 111 L879.8 269" stroke="#dedede" stroke-width="1.3" fill="none"/>
+<text x="879.8" y="291" text-anchor="middle" font-weight="400" font-size="15">200</text>
+<text x="24" y="138" text-anchor="start" font-weight="400" font-size="17">Threshold 145</text>
+<text x="180" y="138" text-anchor="start" font-weight="400" font-size="17">KPLIB</text>
+<path d="M551.06 132 L763.13 132" stroke="#171717" stroke-width="2.2" fill="none"/>
+<path d="M551.06 126 L551.06 138" stroke="#171717" stroke-width="2" fill="none"/>
+<path d="M763.13 126 L763.13 138" stroke="#171717" stroke-width="2" fill="none"/>
+<circle cx="646.62" cy="132" r="6" fill="#111111"/>
+<text x="973" y="138" text-anchor="end" font-weight="700" font-size="18">99.5</text>
+<text x="24" y="177" text-anchor="start" font-weight="400" font-size="17">Threshold 145</text>
+<text x="180" y="177" text-anchor="start" font-weight="400" font-size="17">Parcels</text>
+<path d="M459.8 171 L825.94 171" stroke="#171717" stroke-width="2.2" fill="none"/>
+<path d="M459.8 165 L459.8 177" stroke="#171717" stroke-width="2" fill="none"/>
+<path d="M825.94 165 L825.94 177" stroke="#171717" stroke-width="2" fill="none"/>
+<circle cx="640.14" cy="171" r="6" fill="#111111"/>
+<text x="973" y="177" text-anchor="end" font-weight="700" font-size="18">96.7</text>
+<text x="24" y="216" text-anchor="start" font-weight="400" font-size="17">Donor schedule</text>
+<text x="180" y="216" text-anchor="start" font-weight="400" font-size="17">KPLIB</text>
+<path d="M363.31 210 L757.08 210" stroke="#171717" stroke-width="2.2" fill="none"/>
+<path d="M363.31 204 L363.31 216" stroke="#171717" stroke-width="2" fill="none"/>
+<path d="M757.08 204 L757.08 216" stroke="#171717" stroke-width="2" fill="none"/>
+<circle cx="504.3" cy="210" r="6" fill="#111111"/>
+<text x="973" y="216" text-anchor="end" font-weight="700" font-size="18">38.1</text>
+<text x="24" y="255" text-anchor="start" font-weight="400" font-size="17">Donor schedule</text>
+<text x="180" y="255" text-anchor="start" font-weight="400" font-size="17">Parcels</text>
+<path d="M472.72 249 L750.9 249" stroke="#171717" stroke-width="2.2" fill="none"/>
+<path d="M472.72 243 L472.72 255" stroke="#171717" stroke-width="2" fill="none"/>
+<path d="M750.9 243 L750.9 255" stroke="#171717" stroke-width="2" fill="none"/>
+<circle cx="614.87" cy="249" r="6" fill="#111111"/>
+<text x="973" y="255" text-anchor="end" font-weight="700" font-size="18">85.8</text>
+<path d="M23 191 L976 191" stroke="#bbbbbb" stroke-width="1" fill="none"/>
+<path d="M23 270 L976 270" stroke="#171717" stroke-width="1" fill="none"/>
+<text x="500" y="320" text-anchor="middle" font-weight="400" font-size="16">Control minus candidate, mean objective evaluations to 93% of the optimum</text>
+</g></svg>
