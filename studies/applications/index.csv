@@ -1,0 +1,9 @@
+topic,scope,files,archive
+Airport pavement assessment,Estimate pavement properties from measured deflections.,13,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/airport-pavement-ga
+Survival prediction,Explore genetic search for neural network weights using synthetic data.,13,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/astrand-ferris-gnn
+Building thermal design,Compare fixed and variable genetic parameters for design choices.,31,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/building-thermal-ga-saga
+Pipeline leak localization,Estimate a leak location from negative pressure wave observations.,12,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/ga-npw-leak-localization
+Irrigation networks,Evaluate network design choices and pumping costs.,16,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/irrigation-network-ga
+Pump scheduling,Represent pump operating schedules subject to system constraints.,3,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/legacy-pump-scheduling
+Source localization,Estimate a source position from observations on a sensor grid.,21,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/nmga-strong-source
+Distribution network faults,Evaluate fault location estimates on synthetic network cases.,13,https://github.com/ChepaMaksym/GA-article-test/tree/97b3e0a38afe89cfee665da2258a6a58584067e9/old/research/spso-ga-fault-location

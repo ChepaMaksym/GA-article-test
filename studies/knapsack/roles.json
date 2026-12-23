@@ -1,0 +1,251 @@
+{
+  "roles": [
+    {
+      "pc": 90,
+      "metric": "gap",
+      "candidate": [
+        90,
+        "A4",
+        15,
+        2,
+        1,
+        145,
+        null
+      ],
+      "controls": {
+        "k2": [
+          90,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "k3": [
+          90,
+          "fixed",
+          15,
+          3,
+          1,
+          145,
+          null
+        ],
+        "tuned_static": [
+          90,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "same_mechanism_H145": [
+          90,
+          "A4",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "donor_schedule": [
+          "donor",
+          90,
+          "A4",
+          15,
+          2,
+          1,
+          145,
+          null
+        ]
+      }
+    },
+    {
+      "pc": 90,
+      "metric": "t93",
+      "candidate": [
+        90,
+        "A4",
+        15,
+        2,
+        1,
+        28,
+        null
+      ],
+      "controls": {
+        "k2": [
+          90,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "k3": [
+          90,
+          "fixed",
+          15,
+          3,
+          1,
+          145,
+          null
+        ],
+        "tuned_static": [
+          90,
+          "fixed",
+          15,
+          3,
+          1,
+          145,
+          null
+        ],
+        "same_mechanism_H145": [
+          90,
+          "A4",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "donor_schedule": [
+          "donor",
+          90,
+          "A4",
+          15,
+          2,
+          1,
+          28,
+          null
+        ]
+      }
+    },
+    {
+      "pc": 100,
+      "metric": "gap",
+      "candidate": [
+        100,
+        "A5",
+        15,
+        2,
+        1,
+        700,
+        50
+      ],
+      "controls": {
+        "k2": [
+          100,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "k3": [
+          100,
+          "fixed",
+          15,
+          3,
+          1,
+          145,
+          null
+        ],
+        "tuned_static": [
+          100,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "same_mechanism_H145": [
+          100,
+          "A5",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "donor_schedule": [
+          "donor",
+          100,
+          "A5",
+          15,
+          2,
+          1,
+          700,
+          50
+        ]
+      }
+    },
+    {
+      "pc": 100,
+      "metric": "t93",
+      "candidate": [
+        100,
+        "A5",
+        15,
+        2,
+        1,
+        28,
+        null
+      ],
+      "controls": {
+        "k2": [
+          100,
+          "fixed",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "k3": [
+          100,
+          "fixed",
+          15,
+          3,
+          1,
+          145,
+          null
+        ],
+        "tuned_static": [
+          100,
+          "fixed",
+          15,
+          2,
+          5,
+          145,
+          null
+        ],
+        "same_mechanism_H145": [
+          100,
+          "A5",
+          15,
+          2,
+          1,
+          145,
+          null
+        ],
+        "donor_schedule": [
+          "donor",
+          100,
+          "A5",
+          15,
+          2,
+          1,
+          28,
+          null
+        ]
+      }
+    }
+  ],
+  "followup_digest": "80ddc0faf39229a0b8fdd1675142c8b3fe0b37b423ec8b63a7b33256e3de89a9",
+  "independent_recipient_runs": 4200,
+  "independent_donor_runs": 1200
+}

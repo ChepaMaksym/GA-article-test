@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "block": "parameters",
+      "case": "UC-s020",
+      "path": "data/parameters/UC-s020.json",
+      "sha256": "4b5e6a508e0391c39d91f7cded566be15424da12b91dc4ba990d5f0ee2b0f9f1",
+      "source_sha256": "473bcb30c059190fddf880833149c813b1ea782aa2388fb61d87a2fbf2478afb"
+    },
+    {
+      "block": "parameters",
+      "case": "SC-s020",
+      "path": "data/parameters/SC-s020.json",
+      "sha256": "08795becd64aa6e54046f82002566173ff5cae80d4a3d872a4fc7283fddefecc",
+      "source_sha256": "fbf1ee71ecab7dc99b83979798d68fa2e3100f08b65675c236dc37c5d3ce3ad9"
+    },
+    {
+      "block": "tournament",
+      "case": "UC-s040",
+      "path": "data/tournament/UC-s040.json",
+      "sha256": "11959a05d5d74c4de64b024c09111ee0c72495fa3fc9c2249e1ee90ff5779ef8",
+      "source_sha256": "58890625a41951307fb1a71fdc140680b6b2de1f2198d3c604272962f0cd9565"
+    },
+    {
+      "block": "tournament",
+      "case": "SC-s040",
+      "path": "data/tournament/SC-s040.json",
+      "sha256": "5918ae646d4f9dd3c129909f5aa8658eeb77d0cbdf2ef123b88ce99ada175668",
+      "source_sha256": "d8127f9a1b67b7849e918d39847ef649ef85ef72e1fad23ec28cbcc0654fd5e6"
+    }
+  ]
+}
